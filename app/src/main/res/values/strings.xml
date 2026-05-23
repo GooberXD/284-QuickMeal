@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">QuickMeal</string>
+    <string name="welcome">Welcome</string>
+    <string name="sign_in_to_your_account">Sign in to your account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forget_password">Forget Password?</string>
+    <string name="log_in">LOG IN</string>
+    <string name="dont_have_an_account">Don’t have an account?</string>
+    <string name="register_now">Register Now</string>
+
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_to_start">Sign up to start your journey</string>
+    <string name="register">REGISTER</string>
+    <string name="terms_service_agreement">By signing up, you agree to our Terms of Service</string>
+    <string name="terms_of_service">Terms of Service</string>
+
+    <!-- Dashboard Strings -->
+    <string name="kitchen_dashboard">Your Kitchen Dashboard</string>
+    <string name="search_dish">Search Dish</string>
+    <string name="filter_by">Filter by:</string>
+    <string name="quick_dinner">Quick Dinner</string>
+    <string name="breakfast">Quick Breakfast</string>
+    <string name="lunch">Quick Lunch</string>
+    <string name="available_ingredients">Your Available Ingredients</string>
+    <string name="add_more">Add More</string>
+    <string name="top_suggestions">Top Suggestions</string>
+    <string name="simple_scrambled_eggs">Simple Scrambled Eggs</string>
+    <string name="ingredients_used_dashboard">Ingredients Used: 3/4</string>
+    <string name="prep_time_dashboard">Prep Time: 10 min</string>
+    <string name="home">Home</string>
+    <string name="my_recipes">My Recipes</string>
+    <string name="profile">Profile</string>
+
+    <!-- Profile Strings -->
+    <string name="your_profile">Your Profile</string>
+    <string name="log_out">Log Out</string>
+    <string name="statistics">Statistics</string>
+    <string name="recipes_created_title">Recipes Created:</string>
+    <string name="favorite_cuisine_title">Favorite Cuisine:</string>
+    <string name="activity_feed">Activity Feed</string>
+    <string name="activity_text_format">%1$s %2$s</string>
+
+    <!-- Recipes Strings -->
+    <string name="post_details">Recipe Details</string>
+    <string name="save">Save</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="recipe_image">Recipe Image</string>
+    <string name="like">Like</string>
+    <string name="prep_time">Prep Time</string>
+    <string name="recipes_created_count">%1$d Recipes Created</string>
+    <string name="post_recipe">Post Recipe</string>
+    <string name="prep_time_format">Prep Time: %1$s mins</string>
+
+    <!-- Post Recipe Strings -->
+    <string name="post_new_recipe">Post New Recipe</string>
+    <string name="publish">Publish</string>
+    <string name="add_recipe_photo">Add Recipe Photo</string>
+    <string name="cuisine_style_label">Cuisine Style (Optional)</string>
+    <string name="cuisine_style_hint">e.g., Italian, Mexican, Asian</string>
+    <string name="meal_type_label">Meal Type *</string>
+    <string name="meal_type_breakfast">Quick Breakfast</string>
+    <string name="meal_type_lunch">Quick Lunch</string>
+    <string name="meal_type_dinner">Quick Dinner</string>
+    <string name="recipe_title_label">Recipe Title *</string>
+    <string name="recipe_title_hint">e.g., Grand’s Lasagna</string>
+    <string name="description_label">Description *</string>
+    <string name="description_hint">Share a brief overview and instructions…</string>
+    <string name="prep_time_label">Prep Time *</string>
+    <string name="minutes">minutes</string>
+    <string name="ingredients_used_label">Ingredients Used *</string>
+    <string name="ingredients_list_header">Ingredients List</string>
+    <string name="add_ingredient">Add Ingredient</string>
+    <string name="line_label">Line %1$d:</string>
+    <string name="qty_hint">Qty</string>
+    <string name="unit_hint">Unit</string>
+    <string name="ingredient_name_hint">Ingredient Name</string>
+    <string name="open_ingredients">Open Ingredients Sidebar</string>
+    <string name="quantity_label">Quantity: %1$d</string>
+    <string name="empty_ingredients_hint">Your available ingredient list is empty, try putting your available ingredients</string>
+    <string name="empty_suggestions_hint">No suggestions found. Add ingredients to your kitchen to see what you can cook!</string>
+</resources>

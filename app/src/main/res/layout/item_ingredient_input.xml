@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/tvLineLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginEnd="8dp" />
+
+    <EditText
+        android:id="@+id/etQuantity"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_search_bar"
+        android:hint="@string/qty_hint"
+        android:inputType="numberDecimal"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:layout_marginEnd="8dp"
+        android:autofillHints="none" />
+
+    <EditText
+        android:id="@+id/etUnit"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_search_bar"
+        android:hint="@string/unit_hint"
+        android:inputType="text"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:layout_marginEnd="8dp"
+        android:autofillHints="none" />
+
+    <EditText
+        android:id="@+id/etIngredientName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@drawable/bg_search_bar"
+        android:hint="@string/ingredient_name_hint"
+        android:inputType="text"
+        android:padding="10dp"
+        android:textSize="14sp"
+        android:autofillHints="none" />
+
+</LinearLayout>
